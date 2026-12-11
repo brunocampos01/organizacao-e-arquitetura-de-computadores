@@ -61,7 +61,7 @@
 <br/>
 
 ### Livros de Referência
-- Organização Estruturada de Computadores - Tanenbaum: [pdf](livros/Organiza%C3%A7%C3%A3o%20Estruturada%20de%20Computadores.pdf)
+- TANENBAUM, Andrew S. *Organização Estruturada de Computadores*. Pearson.
 
 ---
 
