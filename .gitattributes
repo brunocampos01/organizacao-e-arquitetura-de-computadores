@@ -4,20 +4,19 @@
 ###############################################################################
 # Set default behavior to automatically normalize line endings.
 ###############################################################################
-* text=auto
-* text eol=lf
+* text=auto eol=lf
 
 # Documents
-*.doc  diff=astextplain
-*.DOC  diff=astextplain
-*.docx diff=astextplain
-*.DOCX diff=astextplain
-*.dot  diff=astextplain
-*.DOT  diff=astextplain
-*.pdf  diff=astextplain
-*.PDF  diff=astextplain
-*.rtf  diff=astextplain
-*.RTF  diff=astextplain
+*.doc  binary diff=astextplain
+*.DOC  binary diff=astextplain
+*.docx binary diff=astextplain
+*.DOCX binary diff=astextplain
+*.dot  binary diff=astextplain
+*.DOT  binary diff=astextplain
+*.pdf  binary diff=astextplain
+*.PDF  binary diff=astextplain
+*.rtf  binary diff=astextplain
+*.RTF  binary diff=astextplain
 
 *.gitattributes text
 .gitignore      text
@@ -62,6 +61,13 @@
 *.tar           binary
 *.7z            binary
 *.ttf           binary
+*.ppt           binary
+*.pptx          binary
+*.xls           binary
+*.xlsx          binary
+
+# Source files of the course
+*.asm           text eol=lf
 
 ###############################################################################
 # Python
